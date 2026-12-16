@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar | Passo Certo</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="../index.html">Passo Certo</a>
+    <nav><a href="../index.html">Início</a><a href="./cadastro.html">Cadastrar</a></nav>
+  </header>
+  <main class="pagina-formulario">
+    <section class="caixa-formulario">
+      <h1>Entrar</h1>
+      <form id="formLogin">
+        <label for="inputLogin">E-mail</label>
+        <input id="inputLogin" type="email" required placeholder="seuemail@exemplo.com">
+        <label for="senhaLogin">Senha</label>
+        <input id="senhaLogin" type="password" required placeholder="Digite sua senha">
+        <button type="submit">Entrar</button>
+      </form>
+      <p id="mensagemLogin" class="mensagem" aria-live="polite"></p>
+      <p><a href="./esqueci-senha.html">Esqueci minha senha</a></p>
+      <p>Ainda não tem conta? <a href="./cadastro.html">Cadastre-se</a>.</p>
+    </section>
+  </main>
+  <footer><p>© 2026 Passo Certo - Projeto escolar</p></footer>
+</body>
+</html>
